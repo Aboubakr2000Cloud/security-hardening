@@ -181,7 +181,6 @@ ecs-weather-platform-secured/
 │   │   ├── alb/
 │   │   ├── ecr/
 │   │   ├── ecs/
-│   │   ├── iam/
 │   │   ├── monitoring/
 │   │   ├── rds/
 │   │   ├── security/
